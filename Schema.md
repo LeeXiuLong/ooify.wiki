@@ -37,3 +37,27 @@
 
 * index on name
 * index on artist_id
+
+## **Tracks**
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | primary key, not null |
+| name         | string    | not null, indexed     |
+| artist_id    | integer   | not null, indexed     |
+| album_id     | integer   | not null, indexed     |
+| runtime      | integer   | not null              |
+| track_number | integer   | not null              |
+* index on name
+* index on artist_id
+* index on album_id
+
+## **Playlists**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| name        | string    | not null, indexed     |
+| user_id     | integer   | not null, indexed     |
+| runtime     | integer   | not null              |
+| public      | boolean   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
