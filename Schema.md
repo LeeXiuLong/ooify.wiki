@@ -9,6 +9,8 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
+| birthdate       | datetime  | not null                  |
+| gender          | datetime  | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -22,8 +24,8 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
 | name        | string    | not null, indexed     |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 * index on name
 
 ## **Albums**
@@ -34,9 +36,8 @@
 | artist_id    | integer   | not null, indexed     |
 | release_year | datetime  | not null              |
 | label        | string    | not null              |
-| runtime      | integer   | not null              |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
 
 * index on name
 * index on artist_id
@@ -46,12 +47,13 @@
 |--------------|-----------|-----------------------|
 | id           | integer   | primary key, not null |
 | name         | string    | not null, indexed     |
-| artist_id    | integer   | not null, indexed     |
 | album_id     | integer   | not null, indexed     |
+| artist_id    | integer   | not null, indexed     |
 | runtime      | integer   | not null              |
 | track_number | integer   | not null              |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| url          | integer   | not null              |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
 * index on name
 * index on artist_id
 * index on album_id
@@ -66,5 +68,30 @@
 | public      | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+
+## **Followed Playlists**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| playlist_id | integer   | not null              |
+| follower_id | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## **Playlist Tracks**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| playlist_id | integer   | not null              |
+| track_id    | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## **Liked Songs**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| user_id     | integer   | not null              |
+| track_id    | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
