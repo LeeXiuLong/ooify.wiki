@@ -22,7 +22,8 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
 | name        | string    | not null, indexed     |
-
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 * index on name
 
 ## **Albums**
@@ -34,6 +35,8 @@
 | release_year | datetime  | not null              |
 | label        | string    | not null              |
 | runtime      | integer   | not null              |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 * index on name
 * index on artist_id
@@ -47,6 +50,8 @@
 | album_id     | integer   | not null, indexed     |
 | runtime      | integer   | not null              |
 | track_number | integer   | not null              |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 * index on name
 * index on artist_id
 * index on album_id
@@ -61,3 +66,5 @@
 | public      | boolean   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
