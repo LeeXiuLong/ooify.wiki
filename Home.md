@@ -5,3 +5,4 @@ Welcome to the ooify wiki!
 ***
 * [MVP List](https://github.com/LeeXiuLong/ooify/wiki/MVP-List)
 * [Schema](https://github.com/LeeXiuLong/ooify/wiki/Schema)
+* [Sample State](https://github.com/LeeXiuLong/ooify/wiki/Sample-State)
