@@ -21,6 +21,7 @@ Ooify is a clone of the popular music streaming site Spotify, which allows users
 ## 5. Continuous play while navigating site (9/30/2020 2 days)
 * Songs should be constantly playing when navigating from page to page on the site.
 * Users have the ability to pause the player, skip to the next song, raise and lower the volume of a song, and add songs to the current queue.
+* Users should be able to put playlists and queues on shuffle and repeat.
 * Songs should continue playing after songs end depending on where the track was selected.
 ## 6. Following playlists/Friending users(10/1/2020 1 day)
 * A user should be able to follow playlists which will then in turn store the playlist in their list of playlists. The user can follow playlists from the playlists show page.
