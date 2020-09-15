@@ -95,3 +95,21 @@
 | track_id    | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+## **Followed Artists**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| user_id     | integer   | not null              |
+| artist_id   | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+## **Saved Albums**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| user_id     | integer   | not null              |
+| album_id    | integer   | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
