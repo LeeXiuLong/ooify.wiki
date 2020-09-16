@@ -1,9 +1,9 @@
 ## HTML
-* GET/ StaticPagesController#root
+* ```GET/ StaticPagesController#root```
 ## API Endpoints
 ### users
-* ``` GET /api/users/:id - returns the user information, number of followers, number of public playlists, and their imageUrl
-* POST /api/users - Sign Up ```
+* ```GET /api/users/:id``` - returns the user information, number of followers, number of public playlists, and their imageUrl
+* ```POST /api/users - Sign Up ```
 * ``` GET /api/users/:id/playlists ``` - returns a list of all of the playlists that a user is following. 
 * ``` GET /api/users/:id/liked_songs ``` - returns a special playlist of liked songs by a user. 
 * ``` GET /api/users/:id/albums ``` - returns a list of the albums that a user is following 
