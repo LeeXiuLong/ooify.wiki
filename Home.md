@@ -7,3 +7,4 @@ Welcome to the ooify wiki!
 * [Schema](https://github.com/LeeXiuLong/ooify/wiki/Schema)
 * [Sample State](https://github.com/LeeXiuLong/ooify/wiki/Sample-State)
 * [Backend Routes](https://github.com/LeeXiuLong/ooify/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/LeeXiuLong/ooify/wiki/Frontend-Routes)
