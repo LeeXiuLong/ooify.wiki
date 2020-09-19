@@ -27,7 +27,6 @@
 * ```GET /api/tracks/:id``` - This will display all the relevant values for a track including title, artist_id, album_artwork and runtime.
 * ``` GET /api/users/:id/liked_songs ``` - returns a special playlist of liked songs by a user.
 * ``` PATCH /api/users/:id/liked_songs ``` - adds to or removes from a special playlist of liked songs by a user.
-* ```GET /api/albums/:id/tracks``` - Gets all of the tracks for a specific album and all of their relevant information including title, artist_id, and runtime.
 
 
 Although it may seem odd at first I have decided to not let Artists to be able to be created by Users as we are not implementing the Spotify for Artists feature and which is a completely different app. Therefore users cannot in fact do any CUD of our CRUD for artists, albums or tracks. They can only do CRUD for playlists. As well as obviously make new userswhen they sign up for an account with our website. Also it may seem odd to have a show page for our tracks however our nav at the bottom of our application that has the current track played will be our show page. 
