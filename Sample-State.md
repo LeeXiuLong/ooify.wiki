@@ -71,6 +71,9 @@
                 name: "Appletree",
                 runtime: 265,
                 song_url: "someSongUrl"
+                artist_id: 1,
+                album_id: 123
+
             },
 
             10: {
@@ -78,6 +81,8 @@
                 name: "I Really Like You",
                 runtime: 204,
                 song_url: "someSongUrl"
+                artist_id: 2,
+                album_id: 23
             }
         }
 
