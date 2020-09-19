@@ -26,6 +26,8 @@
 | name        | string    | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+| image_url   | string    | unique, not null      |
+| bio         | text      | not null              |
 * index on name
 
 ## **Albums**
@@ -38,6 +40,7 @@
 | label        | string    | not null              |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
+| album_image_url | string | not null, unique      | 
 
 * index on name
 * index on artist_id
