@@ -49,3 +49,5 @@ The following routes, will define all the components.
 * `artist/:artistId` - ArtistShow
     * `/discography` -ArtistAlbumIndex
 * `/album/:albumId` - AlbumShow
+* /signup
+* /login
