@@ -3,27 +3,35 @@
 Components have the following structure:
 * `Root`
     * App
-        * Shortcuts
-        * Recently Played
-        * Sidebar
-            * Playlists
-            * MainFunctions
-                * Home
-                * User Library
-                    * User Playlist Index
-                    * User Album Index
-                    * User Artist Index
-                * Search
-        * TrackShow/Continous Play
-        * UserDropdown
-            * CurrentUser Show Page
-        * Artist Show Page
-            * Top Songs
-            * Popular Releases
-                * Album Artist Index Page
-                    * Album Show Page
-                        * TrackItem
-            * About
+        * Splash
+            * TopBar
+                * Premium
+                * Help
+                * Download
+                * SignUp
+                * Log In
+        * Home
+            * Shortcuts
+            * Recently Played
+            * Sidebar
+                * Playlists
+                * MainFunctions
+                    * Home
+                    * User Library
+                        * User Playlist Index
+                        * User Album Index
+                        * User Artist Index
+                    * Search
+            * TrackShow/Continous Play
+            * UserDropdown
+                * CurrentUser Show Page
+            * Artist Show Page
+                * Top Songs
+                * Popular Releases
+                    * Album Artist Index Page
+                        * Album Show Page
+                            * TrackItem
+                * About
 
 ***
 
